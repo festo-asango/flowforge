@@ -3,7 +3,7 @@
 **A lightweight async DAG workflow engine for Python: retries, timeouts, result caching,
 fan-out and a CLI, in about 800 lines with zero dependencies.**
 
-![CI](https://github.com/sharp-boy799/flowforge/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/festo-asango/flowforge/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)

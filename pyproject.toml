@@ -9,7 +9,7 @@ description = "A lightweight async DAG workflow engine: retries, timeouts, cachi
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "sharp-boy799" }]
+authors = [{ name = "Festo Asango" }]
 keywords = ["workflow", "dag", "asyncio", "pipeline", "orchestration"]
 
 [project.optional-dependencies]
